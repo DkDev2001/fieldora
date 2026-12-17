@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="22dp"
+        android:paddingTop="18dp"
+        android:paddingEnd="22dp"
+        android:paddingBottom="30dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/backButton"
+            style="@style/Widget.Fieldora.IconButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="Back"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
+            android:padding="0dp"
+            android:text=""
+            app:icon="@drawable/ic_arrow_back"
+            app:iconPadding="0dp"
+            app:iconSize="18dp" />
+
+        <TextView style="@style/TextAppearance.Fieldora.Eyebrow"
+            android:id="@+id/formEyebrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+           
+            android:text="FIELD ENTRY"
+           
+           
+            />
+
+        <TextView style="@style/TextAppearance.Fieldora.FormTitle"
+            android:id="@+id/formTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Log a visit"
+           
+           
+            />
+
+        <TextView style="@style/TextAppearance.Fieldora.Subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="24dp"
+            android:text="Capture the outcome while it's fresh."
+           
+            />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.Fieldora.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView style="@style/TextAppearance.Fieldora.FieldLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                   
+                    android:text="SHOP NAME *"
+                   
+                   
+                    />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/shopNameLayout"
+                    style="@style/Widget.Fieldora.TextInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    android:hint="e.g. Green Valley Market">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        style="@style/Widget.Fieldora.TextInputField"
+                        android:id="@+id/shopNameInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textCapWords"
+                        android:maxLines="1"
+                        android:textColor="@color/text_primary" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <TextView style="@style/TextAppearance.Fieldora.FieldLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                   
+                    android:text="VISIT OUTCOME *"
+                   
+                   
+                    />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/outcomeLayout"
+                    style="@style/Widget.Fieldora.TextInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    android:hint="Select an outcome">
+
+                    <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                        style="@style/Widget.Fieldora.OutcomeField"
+                        android:id="@+id/outcomeInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:clickable="true"
+                        android:dropDownHeight="240dp"
+                        android:dropDownVerticalOffset="4dp"
+                        android:focusable="false"
+                        android:gravity="center_vertical"
+                        android:inputType="none"
+                        android:minHeight="56dp"
+                        android:paddingStart="16dp"
+                        android:paddingTop="0dp"
+                        android:paddingBottom="0dp"
+                        android:popupBackground="@drawable/bg_dropdown"
+                        android:textColor="@color/text_primary"
+                        android:textSize="16sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <TextView style="@style/TextAppearance.Fieldora.FieldLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                   
+                    android:text="NOTE · OPTIONAL"
+                   
+                   
+                    />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.Fieldora.TextInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    android:hint="Add any useful details">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        style="@style/Widget.Fieldora.TextInputField"
+                        android:id="@+id/noteInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="top"
+                        android:inputType="textCapSentences|textMultiLine"
+                        android:maxLines="5"
+                        android:minLines="3"
+                        android:textColor="@color/text_primary" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <TextView style="@style/TextAppearance.Fieldora.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="Saved on this device first. Sync runs after saving."
+                   
+                    />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/saveVisitButton"
+            style="@style/Widget.Fieldora.PrimaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:text="Save visit" />
+    </LinearLayout>
+</ScrollView>

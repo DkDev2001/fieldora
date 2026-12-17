@@ -1,0 +1,7 @@
+<resources>
+    <color name="primary">#93C5FD</color><color name="on_primary">#08244A</color><color name="primary_container">#1E3A5F</color>
+    <color name="background">#0B1220</color><color name="surface">#111C2E</color>
+    <color name="text_primary">#F3F6FC</color><color name="text_secondary">#A7B4C8</color>
+    <color name="border">#26364D</color><color name="success">#86EFAC</color><color name="success_container">#123322</color>
+    <color name="warning">#FCD34D</color><color name="warning_container">#3C2D0C</color><color name="error">#FCA5A5</color><color name="ripple">#3393C5FD</color><color name="disabled_text">#64748B</color><color name="disabled_surface">#111C2E</color><color name="disabled_stroke">#26364D</color><color name="transparent">#00000000</color><color name="toggle_track_light">#26364D</color><color name="toggle_track_dark">#1E3A5F</color><color name="toggle_thumb_light">#F3F6FC</color><color name="toggle_thumb_dark">#0B1220</color><color name="theme_sun">#FBBF24</color><color name="theme_moon">#93C5FD</color>
+</resources>
